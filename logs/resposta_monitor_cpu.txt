@@ -1,0 +1,17 @@
+
+=========================================
+MONITORAMENTO DE CPU
+=========================================
+Data/Hora: 2026-07-03 09:27:15
+
+Uso da CPU: 8.0 %
+
+Núcleos Físicos: 10
+Núcleos Lógicos: 12
+
+Frequência Atual: 1800.00 MHz
+Frequência Máxima: 1800.00 MHz
+Frequência Mínima: 0.00 MHz
+
+=========================================
+

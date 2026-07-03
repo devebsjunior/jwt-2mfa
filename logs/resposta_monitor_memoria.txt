@@ -1,0 +1,49 @@
+
+========================================
+MONITORAMENTO DE MEMÓRIA
+========================================
+Data/Hora: 2026-07-03 09:29:07.125492
+
+Total: 31.69 GB
+Utilizada: 13.09 GB
+Livre: 18.60 GB
+Percentual: 41.3 %
+
+========================================
+
+========================================
+MONITORAMENTO DE MEMÓRIA
+========================================
+Data/Hora: 2026-07-03 09:30:28.841079
+
+Total: 31.69 GB
+Utilizada: 13.23 GB
+Livre: 18.46 GB
+Percentual: 41.8 %
+
+========================================
+PROCESSOS COM MAIOR CONSUMO DE MEMÓRIA
+========================================
+
+PID: 5872     MEM:   601.86 MB   PROGRAMA: SentinelAgent.exe
+PID: 21696    MEM:   419.87 MB   PROGRAMA: msedgewebview2.exe
+PID: 24528    MEM:   405.68 MB   PROGRAMA: explorer.exe
+PID: 4124     MEM:   400.23 MB   PROGRAMA: MemCompression
+PID: 27276    MEM:   376.49 MB   PROGRAMA: msedgewebview2.exe
+PID: 18988    MEM:   360.34 MB   PROGRAMA: Code.exe
+PID: 30136    MEM:   356.16 MB   PROGRAMA: msedge.exe
+PID: 13828    MEM:   319.31 MB   PROGRAMA: msedge.exe
+PID: 11968    MEM:   306.76 MB   PROGRAMA: msedge.exe
+PID: 14836    MEM:   305.59 MB   PROGRAMA: Microsoft.AAD.BrokerPlugin.exe
+PID: 5936     MEM:   267.07 MB   PROGRAMA: WavesSysSvc64.exe
+PID: 17836    MEM:   236.39 MB   PROGRAMA: msedge.exe
+PID: 31148    MEM:   231.94 MB   PROGRAMA: StartMenuExperienceHost.exe
+PID: 2744     MEM:   212.27 MB   PROGRAMA: Code.exe
+PID: 25328    MEM:   207.36 MB   PROGRAMA: Code.exe
+PID: 29432    MEM:   203.01 MB   PROGRAMA: msedgewebview2.exe
+PID: 28852    MEM:   182.06 MB   PROGRAMA: M365Copilot.exe
+PID: 3916     MEM:   180.60 MB   PROGRAMA: dwm.exe
+PID: 11176    MEM:   179.71 MB   PROGRAMA: WindowsTerminal.exe
+PID: 27992    MEM:   177.83 MB   PROGRAMA: SearchHost.exe
+
+========================================
